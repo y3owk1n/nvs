@@ -4,15 +4,15 @@ go 1.26.7
 
 require (
 	github.com/Masterminds/semver v1.5.0
-	github.com/charmbracelet/bubbles v1.0.0
-	github.com/charmbracelet/huh v1.0.0
-	github.com/charmbracelet/lipgloss v1.1.0
-	github.com/charmbracelet/log v1.0.0
+	github.com/charmbracelet/bubbles v1.0.1
+	github.com/charmbracelet/huh v1.0.1
+	github.com/charmbracelet/lipgloss v1.1.1
+	github.com/charmbracelet/log v1.0.1
 	github.com/charmbracelet/x/term v0.2.2
 	github.com/h2non/filetype v1.1.3
 	github.com/muesli/termenv v0.16.0
 	github.com/spf13/cobra v1.10.2
-	golang.org/x/sys v0.48.0
+	golang.org/x/sys v0.50.0
 )
 
 require (
