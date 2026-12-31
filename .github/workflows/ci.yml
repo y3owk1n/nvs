@@ -22,7 +22,7 @@ jobs:
       # Install Devbox on Linux/macOS only
       - name: Install Devbox
         if: runner.os != 'Windows'
-        uses: jetify-com/devbox-install-action@v0.15.0
+        uses: jetify-com/devbox-install-action@v0.16.0
         with:
           enable-cache: true
 
@@ -37,7 +37,7 @@ jobs:
       # Install Golangci directly on Windows
       - name: Setup Golangci
         if: runner.os == 'Windows'
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.12.2
 
